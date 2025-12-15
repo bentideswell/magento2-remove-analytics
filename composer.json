@@ -1,0 +1,20 @@
+{
+    "name": "fishpig/magento2-remove-analytics",
+    "description": "Remove all Magento 2 analytics packages.",
+    "version": "1.0.0",
+    "autoload": {
+        "psr-4": {
+            "Magento\\Analytics\\": "Mock/Magento/Analytics"
+        }
+    },
+    "replace": {
+        "magento/module-analytics": "*",
+        "magento/module-admin-analytics": "*",       
+        "magento/module-catalog-analytics": "*",
+        "magento/module-customer-analytics": "*",
+        "magento/module-google-analytics": "*",
+        "magento/module-quote-analytics": "*",
+        "magento/module-review-analytics": "*",
+        "magento/module-sales-analytics": "*"
+    }
+}
